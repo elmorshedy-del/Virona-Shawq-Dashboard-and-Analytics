@@ -1,0 +1,15 @@
+{
+  "name": "multistore-dashboard",
+  "version": "1.0.0",
+  "description": "Multi-store campaign analytics dashboard for VironaX (Salla) and Shawq (Shopify)",
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "setup": "npm run install:all && npm run build"
+  },
+  "keywords": ["dashboard", "analytics", "meta", "salla", "shopify", "ecommerce"],
+  "license": "MIT"
+}
